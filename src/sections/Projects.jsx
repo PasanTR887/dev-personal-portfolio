@@ -7,7 +7,7 @@ const projects = [
   title: "FarmLink — Agricultural Marketplace Platform",
   description:
     "A full-stack agricultural marketplace that connects farmers directly with buyers, helping reduce middlemen and improve market accessibility. Features include product listings, order management, admin approval, and an AI-assisted Price Assistant.",
-  image: "/projects/farmlink.png",
+  image: "/projects/project6.jpeg",
   tags: ["MongoDB", "Express.js", "React.js", "Node.js", "AI Integration"],
   link: "YOUR_FARMLINK_DEMO_LINK",
   github: "https://github.com/amaliedirisinghe/FarmLink.git",
