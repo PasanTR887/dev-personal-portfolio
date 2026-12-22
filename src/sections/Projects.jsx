@@ -4,6 +4,15 @@ import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 
 const projects = [
   {
+  title: "FarmLink — Agricultural Marketplace Platform",
+  description:
+    "A full-stack agricultural marketplace that connects farmers directly with buyers, helping reduce middlemen and improve market accessibility. Features include product listings, order management, admin approval, and an AI-assisted Price Assistant.",
+  image: "/projects/farmlink.png",
+  tags: ["MongoDB", "Express.js", "React.js", "Node.js", "AI Integration"],
+  link: "YOUR_FARMLINK_DEMO_LINK",
+  github: "https://github.com/amaliedirisinghe/FarmLink.git",
+  },
+  {
     title: "Task Management Application",
     description:
       "A full-stack task management application built to organize tasks and workflows through a responsive frontend, backend API, and database.",
@@ -24,9 +33,9 @@ const projects = [
     title: "Crushify — Dating & Matchmaking Platform",
     description:
       "A web-based matchmaking platform featuring user profiles, matching, messaging, notifications, and database-driven interactions.",
-    image: "/projects/project3.png",
+    image: "/projects/project5.png",
     tags: ["PHP", "MySQL", "JavaScript", "Bootstrap"],
-    link: "#",
+    link: "https://drive.google.com/drive/folders/1fi-PCocgrP3jKRrrPxcdt_d7cX6LbwbF?usp=sharing",
     github: "https://github.com/PasanTR887/Crushify.git",
   },
   {
